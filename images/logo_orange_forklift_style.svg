@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <style>
+      .o{fill:#f97316;}
+      .g{fill:#1f2937;}
+    </style>
+  </defs>
+  <!-- Forklift/P pallet monogram -->
+  <path class="o" d="M60 40h50c25 0 40 17 40 36 0 18-13 33-32 36l-31 5v43c0 6-5 10-10 10H60c-6 0-10-4-10-10V50c0-6 4-10 10-10zm40 27H80v21h20c11 0 17-6 17-11 0-6-6-10-17-10zM80 108h27c12 0 17 5 17 11s-5 11-17 11H80v-22z"/>
+  <!-- pallet feet hint -->
+  <rect class="o" x="58" y="160" width="24" height="12" rx="4"/>
+  <rect class="o" x="118" y="160" width="24" height="12" rx="4"/>
+</svg>

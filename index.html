@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paletimo - Boş Palet Kalmayacak</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --orange:#F97316;
+      --gray-900:#1F2937;
+      --gray-700:#374151;
+      --gray-100:#F3F4F6;
+      --gray-50:#F9FAFB;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Inter',sans-serif;background:var(--gray-100);color:var(--gray-900);}
+    header{background:#fff;display:flex;align-items:center;justify-content:space-between;padding:16px 24px;box-shadow:0 2px 4px rgba(0,0,0,.05);position:sticky;top:0;z-index:10}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:20px}
+    .brand img{width:40px;height:40px;display:block}
+    nav a{margin-left:16px;text-decoration:none;color:var(--gray-700)}
+    .hero{background:#fff;text-align:center;padding:56px 20px}
+    .hero h1{margin:0;font-size:40px;color:var(--orange)}
+    .hero p{max-width:720px;margin:14px auto 0;color:#4B5563;font-size:18px;line-height:1.6}
+    .cta{margin-top:24px;background:var(--orange);color:#fff;border:0;border-radius:10px;padding:12px 20px;font-size:16px;cursor:pointer}
+    .features{background:var(--gray-50);display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;padding:32px 20px;max-width:1100px;margin:0 auto}
+    .card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 2px 6px rgba(0,0,0,.06)}
+    .card h3{margin:0 0 8px 0;color:var(--orange)}
+    footer{background:var(--gray-900);color:#fff;text-align:center;padding:32px;margin-top:24px}
+  </style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <img src="images/logo_orange_forklift_style.svg" alt="Paletimo Logo">
+    <span>Paletimo</span>
+  </div>
+  <nav>
+    <a href="#">Nasıl Çalışır?</a>
+    <a href="#">SSS</a>
+    <a href="#">İletişim</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Boş Palet Kalmayacak</h1>
+  <p>Kamyonunun boş kalan her köşesini paraya dönüştür. Paletimo ile yük sahipleriyle buluş, yükleri sistem eşleştirsin, sen sadece taşı.</p>
+  <button class="cta">Yakında Uygulamada</button>
+</section>
+
+<section class="features">
+  <div class="card">
+    <h3>Akıllı Eşleştirme</h3>
+    <p>Güzergâh ve boşluk bilgine göre en uygun yükler otomatik olarak önerilir.</p>
+  </div>
+  <div class="card">
+    <h3>Şeffaf Fiyatlandırma</h3>
+    <p>Palet bazlı kilometre hesaplamasıyla adil ve hızlı tekliflendirme.</p>
+  </div>
+  <div class="card">
+    <h3>Mobil Uyumlu</h3>
+    <p>Yakında Android ve iOS uygulamasıyla her an her yerden erişim.</p>
+  </div>
+</section>
+
+<footer>
+  © 2025 Paletimo. Tüm hakları saklıdır.
+</footer>
+</body>
+</html>
